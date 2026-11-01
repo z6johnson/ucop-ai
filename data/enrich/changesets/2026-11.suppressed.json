@@ -1,0 +1,201 @@
+{
+  "changeset_id": "2026-11",
+  "suppressed_at": "2026-11-01T17:02:50.624Z",
+  "changes": [
+    {
+      "change_id": "ucop_systemwide.academic_integrity.has_genai_academic_integrity_guidance",
+      "entity_id": "ucop_systemwide",
+      "dimension": "academic_integrity",
+      "field": "has_genai_academic_integrity_guidance",
+      "change_kind": "newly_absent",
+      "proposed_value": false,
+      "prior": {
+        "decision": "reject",
+        "value_fingerprint": "05be0b6e46c029f9",
+        "decided_by": "z6johnson",
+        "decided_at": "2026-06-01T19:59:15.092Z",
+        "changeset_id": "2026-06"
+      }
+    },
+    {
+      "change_id": "uc_berkeley.infrastructure.has_ai_hub_portal",
+      "entity_id": "uc_berkeley",
+      "dimension": "infrastructure",
+      "field": "has_ai_hub_portal",
+      "change_kind": "newly_absent",
+      "proposed_value": false,
+      "prior": {
+        "decision": "reject",
+        "value_fingerprint": "05be0b6e46c029f9",
+        "decided_by": "z6johnson",
+        "decided_at": "2026-06-01T19:59:15.092Z",
+        "changeset_id": "2026-06"
+      }
+    },
+    {
+      "change_id": "uc_berkeley.infrastructure.has_enterprise_ai_platform",
+      "entity_id": "uc_berkeley",
+      "dimension": "infrastructure",
+      "field": "has_enterprise_ai_platform",
+      "change_kind": "newly_absent",
+      "proposed_value": false,
+      "prior": {
+        "decision": "reject",
+        "value_fingerprint": "05be0b6e46c029f9",
+        "decided_by": "z6johnson",
+        "decided_at": "2026-06-01T19:59:15.092Z",
+        "changeset_id": "2026-06"
+      }
+    },
+    {
+      "change_id": "uc_berkeley.training.has_ai_training_program",
+      "entity_id": "uc_berkeley",
+      "dimension": "training",
+      "field": "has_ai_training_program",
+      "change_kind": "newly_absent",
+      "proposed_value": false,
+      "prior": {
+        "decision": "reject",
+        "value_fingerprint": "05be0b6e46c029f9",
+        "decided_by": "z6johnson",
+        "decided_at": "2026-06-01T19:59:15.092Z",
+        "changeset_id": "2026-06"
+      }
+    },
+    {
+      "change_id": "uc_davis.governance.has_academic_senate_ai_body",
+      "entity_id": "uc_davis",
+      "dimension": "governance",
+      "field": "has_academic_senate_ai_body",
+      "change_kind": "newly_absent",
+      "proposed_value": false,
+      "prior": {
+        "decision": "reject",
+        "value_fingerprint": "05be0b6e46c029f9",
+        "decided_by": "z6johnson",
+        "decided_at": "2026-06-01T19:59:15.092Z",
+        "changeset_id": "2026-06"
+      }
+    },
+    {
+      "change_id": "uc_san_francisco.engagement.has_chancellor_ai_directive",
+      "entity_id": "uc_san_francisco",
+      "dimension": "engagement",
+      "field": "has_chancellor_ai_directive",
+      "change_kind": "newly_absent",
+      "proposed_value": false,
+      "prior": {
+        "decision": "reject",
+        "value_fingerprint": "05be0b6e46c029f9",
+        "decided_by": "z6johnson",
+        "decided_at": "2026-06-01T19:59:15.092Z",
+        "changeset_id": "2026-06"
+      }
+    },
+    {
+      "change_id": "llnl.engagement.has_uc_partnership",
+      "entity_id": "llnl",
+      "dimension": "engagement",
+      "field": "has_uc_partnership",
+      "change_kind": "newly_absent",
+      "proposed_value": false,
+      "prior": {
+        "decision": "reject",
+        "value_fingerprint": "05be0b6e46c029f9",
+        "decided_by": "z6johnson",
+        "decided_at": "2026-06-01T19:59:15.092Z",
+        "changeset_id": "2026-06"
+      }
+    },
+    {
+      "change_id": "ucop_systemwide.policy.has_legal_task_force_mapping",
+      "entity_id": "ucop_systemwide",
+      "dimension": "policy",
+      "field": "has_legal_task_force_mapping",
+      "change_kind": "newly_absent",
+      "proposed_value": false,
+      "prior": {
+        "decision": "reject",
+        "value_fingerprint": "05be0b6e46c029f9",
+        "decided_by": "z6johnson",
+        "decided_at": "2026-06-01T19:59:15.092Z",
+        "changeset_id": "2026-06"
+      }
+    },
+    {
+      "change_id": "uc_berkeley.academic_integrity.has_ai_detection_position",
+      "entity_id": "uc_berkeley",
+      "dimension": "academic_integrity",
+      "field": "has_ai_detection_position",
+      "change_kind": "newly_absent",
+      "proposed_value": false,
+      "prior": {
+        "decision": "reject",
+        "value_fingerprint": "05be0b6e46c029f9",
+        "decided_by": "z6johnson",
+        "decided_at": "2026-06-01T19:59:15.092Z",
+        "changeset_id": "2026-06"
+      }
+    },
+    {
+      "change_id": "uc_san_francisco.leadership.has_ai_monitoring_director",
+      "entity_id": "uc_san_francisco",
+      "dimension": "leadership",
+      "field": "has_ai_monitoring_director",
+      "change_kind": "newly_absent",
+      "proposed_value": false,
+      "prior": {
+        "decision": "reject",
+        "value_fingerprint": "05be0b6e46c029f9",
+        "decided_by": "z6johnson",
+        "decided_at": "2026-06-01T19:59:15.092Z",
+        "changeset_id": "2026-06"
+      }
+    },
+    {
+      "change_id": "ucsf_health.leadership.has_ai_monitoring_director",
+      "entity_id": "ucsf_health",
+      "dimension": "leadership",
+      "field": "has_ai_monitoring_director",
+      "change_kind": "newly_absent",
+      "proposed_value": false,
+      "prior": {
+        "decision": "reject",
+        "value_fingerprint": "05be0b6e46c029f9",
+        "decided_by": "z6johnson",
+        "decided_at": "2026-06-01T19:59:15.092Z",
+        "changeset_id": "2026-06"
+      }
+    },
+    {
+      "change_id": "ucsd_health.health_ai.has_faves_principles",
+      "entity_id": "ucsd_health",
+      "dimension": "health_ai",
+      "field": "has_faves_principles",
+      "change_kind": "newly_absent",
+      "proposed_value": false,
+      "prior": {
+        "decision": "reject",
+        "value_fingerprint": "05be0b6e46c029f9",
+        "decided_by": "z6johnson",
+        "decided_at": "2026-06-01T19:59:15.092Z",
+        "changeset_id": "2026-06"
+      }
+    },
+    {
+      "change_id": "ucsd_health.security.has_phi_protection_for_ai",
+      "entity_id": "ucsd_health",
+      "dimension": "security",
+      "field": "has_phi_protection_for_ai",
+      "change_kind": "newly_absent",
+      "proposed_value": false,
+      "prior": {
+        "decision": "reject",
+        "value_fingerprint": "05be0b6e46c029f9",
+        "decided_by": "z6johnson",
+        "decided_at": "2026-06-01T19:59:15.092Z",
+        "changeset_id": "2026-06"
+      }
+    }
+  ]
+}
